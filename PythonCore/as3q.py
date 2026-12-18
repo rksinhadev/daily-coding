@@ -1,0 +1,5 @@
+print("MySirG")
+print("Education Services")
+print("\"MySirG\"")
+print("\"Teacher\'s Day\"")
+print("\\n")

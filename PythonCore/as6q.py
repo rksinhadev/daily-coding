@@ -1,0 +1,5 @@
+print(str(5))
+print(ord('m'))
+print(chr(100))
+print(int("43"))
+print(bool(43))

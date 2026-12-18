@@ -1,0 +1,30 @@
+# C and C++ compiled files
+*.exe
+*.out
+*.o
+*.obj
+*.dll
+
+# Python generated files
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code settings
+.vscode/
+
+# Temporary coding files
+tempCodeRunnerFile.*
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Sensitive files
+.env
+.env.*
+
+# Windows generated files
+Thumbs.db
+Desktop.ini

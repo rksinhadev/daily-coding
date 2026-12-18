@@ -1,0 +1,6 @@
+x=str(input("Enter a String: "))
+print('my' in x)
+y=str(input("Enter another String: "))
+print(x == y)
+print('Red' and 'White')
+print(True or False)
