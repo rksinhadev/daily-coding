@@ -1,10 +1,13 @@
-count=0
-sum=0
-n=int(input("Enter decimal equivalent: "))
-for i in str(n):
-    count+=1
-k=1
-for i in range(2**0,(2**count)+1,2**k):
-    sum+=i
-    k+=1
-print("sum is",sum)
+n = int(input("Enter n: "))
+l1 = []
+num = 2
+
+while len(l1) < n:
+    for i in range(2, num):
+        if num % i == 0:
+            break
+    else:
+        l1.append(num)
+    num += 1
+
+print(l1)
